@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "864354165640",
+    "firebase_url": "https://test-ecba9-default-rtdb.firebaseio.com",
+    "project_id": "test-ecba9",
+    "storage_bucket": "test-ecba9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864354165640:android:950a7d406e04fecf90103d",
+        "android_client_info": {
+          "package_name": "com.example.a_ghosty_tn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "864354165640-eicuqek9u2g87j2u9j9b9buloh74thn0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy351fq1QxMvx0FeSkgn9jawH88rjnegQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "864354165640-eicuqek9u2g87j2u9j9b9buloh74thn0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864354165640:android:327d192b904f761390103d",
+        "android_client_info": {
+          "package_name": "com.example.reading_from_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "864354165640-eicuqek9u2g87j2u9j9b9buloh74thn0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy351fq1QxMvx0FeSkgn9jawH88rjnegQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "864354165640-eicuqek9u2g87j2u9j9b9buloh74thn0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

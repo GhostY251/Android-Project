@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".CameraFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <ImageView
+            android:id="@+id/monitor"
+            android:layout_width="match_parent"
+            android:layout_height="400dp"
+            android:src="@drawable/ic_baseline_videocam_24"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_gravity="center_vertical|center_horizontal"
+            tools:layout_editor_absoluteX="43dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:background="#9FD3D3D3"
+            />
+
+        <!-- <EditText
+             android:id="@+id/ip"
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:inputType="text"
+             android:maxLines="1"
+             android:gravity="center"
+             android:layout_gravity="center_vertical|center_horizontal"
+             app:layout_constraintTop_toBottomOf="@id/monitor"
+             />-->
+
+        <Button
+            android:id="@+id/connect"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:text="@string/CamBtn"
+            android:background="@drawable/round_btn_connect"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/monitor"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:id="@+id/linear"
+            android:layout_marginTop="10dp"
+            app:layout_constraintTop_toBottomOf="@id/connect"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+        <Button
+            android:id="@+id/flash"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:text="@string/CamBtnFlash"
+            android:background="@drawable/round_btn_flash_on"
+            android:layout_marginEnd="10dp"
+            app:layout_constraintTop_toBottomOf="@id/connect"
+             />
+        <Button
+            android:id="@+id/fetch_image_button"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:text="@string/btnGetStill"
+            android:layout_marginStart="10dp"
+            android:background="@drawable/round_btn_get_still"
+            app:layout_constraintTop_toTopOf="@id/flash"
+            app:layout_constraintStart_toEndOf="@id/flash"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        </LinearLayout>
+
+
+
+       <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rssi"
+            android:layout_marginTop="10dp"
+            app:layout_constraintTop_toBottomOf="@id/linear"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:title="@string/MenuTemp"
+        android:icon="@drawable/ic_baseline_device_thermostat_24"
+        android:id="@+id/menu_temp_hum"/>
+    <item
+        android:title="@string/MenuFire"
+        android:icon="@drawable/ic_baseline_fire_extinguisher_24"
+        android:id="@+id/menu_fire_gaz"/>
+    <item
+        android:title="@string/MenuShaking"
+        android:icon="@drawable/ic_baseline_query_stats_24"
+        android:id="@+id/menu_shakes"/>
+    <item
+        android:title="@string/MenuBody"
+        android:icon="@drawable/ic_baseline_spatial_tracking_24"
+        android:id="@+id/menu_body"/>
+    <item
+        android:title="@string/MenuRobot"
+        android:icon="@drawable/robot"
+        android:id="@+id/menu_robot"/>
+
+
+</menu>

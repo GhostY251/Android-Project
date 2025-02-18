@@ -1,0 +1,145 @@
+<resources>
+    <string name="app_name">A-GHOSTY-TN</string>
+    <string name="menu_home">Accueil</string>
+    <string name="menu_location">Emplacement</string>
+    <string name="menu_shakes">Mouvement de secousse</string>
+    <string name="menu_camera">Video en directe</string>
+
+
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_maps">MapsActivity</string>
+
+    <string name="title_activity_settings">Reconfigure les principaux</string>
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Paramètres réseau</string>
+    <string name="sync_header">Autres reconfigurations</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">URL de la caméra 1</string>
+    <string name="reply_title">Ressources de la caméra 1</string>
+
+    <string name="signature_title2">URL de la caméra 2</string>
+    <string name="reply_title2">Ressources de la caméra 2</string>
+    <string-array name="Account_option">
+        <item>Sélectionnez une option</item>
+        <item>Admin</item>
+        <item>Utilisateur normal</item>
+    </string-array>
+    <string name="nbPhone">Numéro de téléphone</string>
+    <string name="Lnames">Noms</string>
+    <string name="LStatus">Temps de travail</string>
+    <string name="Ldelete">supprimer</string>
+    <string name="LogIn">Connexion</string>
+    <string name="LogInphrase">Connectez-vous à votre compte</string>
+    <string name="SignUpphrase">Entrez vos données pour vous s\'inscrire</string>
+    <string name="UserHint">Entrez votre nom</string>
+    <string name="PassHint">Entrez votre mot de passe</string>
+    <string name="EmailHint">Entrez votre email</string>
+    <string name="CpassHint">Confirmer le mot de passe</string>
+    <string name="LogBtn">se connecter</string>
+    <string name="SignUp">s\'inscrire</string>
+    <string name="SignupPhrase1">Nouveau ici ?, Inscrivez-vous</string>
+    <string name="SignUpBtn">s\'inscrire</string>
+    <string name="LogInPhrase2">Vous avez déjà un compte ?, Connexion</string>
+    <string name="Video1">COMMENCER</string>
+    <string name="ToastAdd">Compte ajouté avec succès</string>
+    <string name="ToastExist">Le compte existe déjà</string>
+    <string name="ToastErr">Nom d utilisateur ou mot de passe incorrect</string>
+    <string name="DialogName">Nom</string>
+    <string name="DialogEmail">Email</string>
+    <string name="DialogBtn">mettre à jour</string>
+    <string name="CamBtn">se connecter</string>
+    <string name="CamBtnFlash">Flasher on</string>
+    <string name="FireD">Feu détecté!</string>
+    <string name="FireND">Pas de feu détecté</string>
+    <string name="GazD">Gaz détecté!</string>
+    <string name="GazND">Pas de gaz détecté</string>
+    <string name="Mask">VOUS DEVEZ APPORTER UN MASQUE AVEC VOUS</string>
+    <string name="MenuTemp">Météo</string>
+    <string name="MenuFire">Feu/Gaz</string>
+    <string name="MenuShaking">Secousses</string>
+    <string name="MenuBody">Moniteur corporel</string>
+    <string name="MenuRobot">Statistiques du robot</string>
+    <string name="MenuStt">Paramètres</string>
+    <string name="MenuSupp">Soutien</string>
+    <string name="MenuAcc">Compte</string>
+    <string name="EditAccBtn">Modifier le profil</string>
+    <string name="NightModSw">Mode nuit</string>
+    <string name="NotifSw">Notifications</string>
+    <string name="LangBtn">Langues</string>
+    <string name="ListBtn">Listes</string>
+    <string name="LogOutBtn">Déconnexion</string>
+    <string name="AlertLang">Choisissez la langue...</string>
+    <string name="ToastFahernheit">La valeur est déjà en Fahrenheit</string>
+    <string name="ToastCelcius">La valeur est déjà en Celsius</string>
+    <string name="Engine1">Moteur1</string>
+    <string name="Engine2">Moteur2</string>
+    <string name="General">GÉNÉRAL</string>
+    <string name="Water">NIVEAU D\'EAU</string>
+    <string name="Battery">BATTERIE</string>
+    <string name="QuitAppTitle">Fermeture de l\'Application</string>
+    <string name="QuitAppContent">Voulez-vous vraiment quitter l\'application</string>
+    <string name="QuitAppYes">Oui</string>
+    <string name="QuitAppNo">Non</string>
+    <string name="LangClose">Fermer</string>
+    <string name="NoData">Aucune donnée</string>
+    <string name="Permission">Désolé, vous n\'avez pas l\'autorisation</string>
+    <string name="Sign_up">Inscrivez-vous</string>
+    <string name="log_in">Connexion</string>
+    <string name="AllFields">VEUILLEZ REMPLIR TOUS LES CHAMPS!</string>
+    <string name="Normal_user">Utilisateur normal</string>
+    <string name="ListTitleAlert">SUPPRIMER TOUS LES UTILISATEURS ?</string>
+    <string name="ListTitleContent">ÊTES-VOUS SÛR DE VOULOIR SUPPRIMER TOUS LES COMPTES ?</string>
+    <string name="SupportText1">Besoin d\'aide?</string>
+    <string name="SupportText2">Parlez-nous!</string>
+    <string name="SupportText3">Vous pouvez également nous appeler au (216) 58113274 ou nous envoyer un e-mail à applications.support@gmail.com pour obtenir de l\'aide.</string>
+    <string name="BtnSupport1">Appelez Maintenant</string>
+    <string name="BtnSupport2">Envoyer un e-mail</string>
+    <string name="EmailSubject">Plaintes</string>
+    <string name="EmailContent">Écrivez ici vos plaintes</string>
+    <!-- bodies -->
+    <string name="bodyDetected">Corps actuel détecté</string>
+    <string name="TotalBodyDetected">Nombre total de corps détectés</string>
+    <string name="btnStart">Commencer</string>
+    <string name="btnStop">Arrêter</string>
+    <!--send notif -->
+    <string name="TextToken">Jeton d\'utilisateur distant</string>
+    <string name="BtnToken1">Soumettre</string>
+    <string name="BtnToken2">Copier le jeton</string>
+    <!-- weather -->
+    <string name="humidityText">Humidité</string>
+    <!-- forgot pass -->
+    <string name="forgotPassText">Mot de passe oublié ?</string>
+    <string name="forgotPassDialogTitle">Réinitialiser le mot de passe ?</string>
+    <string name="forgotPassDialogMsg">Entrez votre e-mail pour recevoir un lien de réinitialisation</string>
+    <string name="forgotPassDialogToastSuccess">Le courrier a été envoyé avec succès</string>
+    <string name="forgotPassDialogToastFailed">Une erreur s’est produite, impossible d’envoyer l’e-mail</string>
+    <!-- dialog submit-->
+    <string name="PushFcmeditText1">Entrez votre titre</string>
+    <string name="PushFcmeditText2">Entrez votre message</string>
+    <string name="PushFcmbtn">Envoyer</string>
+    <!-- camera -->
+    <string name="btnGetStill">obtenir une image</string>
+
+    <!-- temp/hum -->
+    <string name="TextNoRain">Pas de pluie</string>
+    <string name="TextRain">Il pleut</string>
+    <string name="TextHeavyRain">Fortes pluies</string>
+    <!-- gps -->
+    <string name="TextLatitude">Latitude</string>
+    <string name="TextLongitude">Longitude</string>
+    <string name="btnMap">Afficher sur la carte</string>
+    <string name="Toastgps">Données téléchargées avec succès</string>
+
+    <string name="FrontLight">Feux avant</string>
+    <string name="BackLight">Rétroéclairage</string>
+    <!-- shakings -->
+    <string name="warningText">S’IL VOUS PLAÎT, ASSUREZ-VOUS D’ACTIVER LE MODE DE SURVEILLANCE POUR RECEVOIR DES VALEURS PLUS PRÉCISES</string>
+
+    <string name="Admin">Admin</string>
+
+    <string name="toastAccessRobot">Ce robot n’est pas accessible car il est hors ligne ou en maintenance.</string>
+</resources>

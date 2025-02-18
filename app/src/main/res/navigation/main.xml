@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.a_ghosty_tn.ProfileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile" />
+    <fragment
+        android:id="@+id/settings"
+        android:name="com.example.a_ghosty_tn.SettingsFragment"
+        android:label="fragment_settings"
+        tools:layout="@layout/fragment_settings" />
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="com.example.a_ghosty_tn.Gallery_Fragment"
+        android:label="fragment_gallery_"
+        tools:layout="@layout/fragment_gallery_" />
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.example.a_ghosty_tn.slideShow_Fragment"
+        android:label="fragment_slide_show_"
+        tools:layout="@layout/fragment_slide_show_" />
+    <fragment
+        android:id="@+id/stream"
+        android:name="com.example.a_ghosty_tn.StreamFragment"
+        android:label="fragment_videoStream"
+        tools:layout="@layout/fragment_stream"/>
+    <fragment
+        android:id="@+id/support"
+        android:name="com.example.a_ghosty_tn.SupportFragment"
+        android:label="fragment_support"
+        tools:layout="@layout/fragment_support"/>
+
+</navigation>

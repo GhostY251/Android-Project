@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="5dp"
+    android:gravity="center"
+    android:background="@drawable/background2">
+
+    <ImageView
+        android:id="@+id/toast_image"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@drawable/warning"
+        android:layout_gravity="center_horizontal"
+        android:contentDescription="Error Icon"/>
+
+    <TextView
+        android:layout_marginLeft="10dp"
+        android:id="@+id/toast_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:text="@string/ToastErr"
+        android:textSize="16sp"
+        android:layout_gravity="center_horizontal" />
+
+</LinearLayout>

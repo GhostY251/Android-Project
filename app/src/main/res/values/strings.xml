@@ -1,0 +1,150 @@
+<resources>
+    <!--suppress MissingTranslation -->
+    <string name="app_name">A-GHOSTY-TN</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_location">Location</string>
+    <string name="menu_shakes">Shaking movement</string>
+    <string name="menu_camera">StreamWatch</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_maps">MapsActivity</string>
+
+    <string name="title_activity_settings">Main Reconfigurations</string>
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Network Settings</string>
+    <string name="sync_header">Other Reconfigures</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">URL Camera 1</string>
+    <string name="reply_title">Resources Camera 1</string>
+
+    <string name="signature_title2">URL Camera 2</string>
+    <string name="reply_title2">Resources Camera 2</string>
+    <string-array name="Account_option">
+        <item>Select option</item>
+        <item>Admin</item>
+        <item>Normal user</item>
+    </string-array>
+    <string name="nbPhone">Phone Number</string>
+    <string name="Lnames">Username</string>
+    <string name="LStatus">Status</string>
+    <string name="Ldelete">delete</string>
+    <string name="LogIn">Log In</string>
+    <string name="LogInphrase">Log in your account</string>
+    <string name="SignUpphrase">Enter your data to register yourself</string>
+    <string name="UserHint">Enter Username</string>
+    <string name="PassHint">Enter Password</string>
+    <string name="EmailHint">Enter Email</string>
+    <string name="CpassHint">Confirm password</string>
+    <string name="LogBtn">log in</string>
+    <string name="SignUp">Sign Up</string>
+    <string name="SignupPhrase1">New here?, Sign up</string>
+    <string name="SignUpBtn">Sign up</string>
+    <string name="LogInPhrase2">Already have an account?, LogIn</string>
+    <string name="Video1">GET STARTED</string>
+    <string name="ToastAdd">Account Added Successfully</string>
+    <string name="ToastExist">Account Already Exists</string>
+    <string name="ToastErr">Wrong Username or Password</string>
+    <string name="DialogName">Name</string>
+    <string name="DialogEmail">Email</string>
+    <string name="DialogBtn">update</string>
+    <string name="CamBtn">connect</string>
+    <string name="CamBtnFlash">Flash on</string>
+    <string name="FireD">Fire Detected!</string>
+    <string name="FireND">No Fire Detected</string>
+    <string name="GazD">Gas Detected!</string>
+    <string name="GazND">No Gas Detected</string>
+    <string name="Mask">U SHOULD BRING MASK WITH U</string>
+    <string name="MenuTemp">Weather</string>
+    <string name="MenuFire">Fire/Gaz</string>
+    <string name="MenuShaking">Shakings</string>
+    <string name="MenuBody">Body Monitor</string>
+    <string name="MenuRobot">Robot Stats</string>
+    <string name="MenuStt">Settings</string>
+    <string name="MenuSupp">Support</string>
+    <string name="MenuAcc">Account</string>
+    <string name="EditAccBtn">Edit Profile</string>
+    <string name="NightModSw">Night Mode</string>
+    <string name="NotifSw">Notifications</string>
+    <string name="LangBtn">Languages</string>
+    <string name="ListBtn">Lists</string>
+    <string name="LogOutBtn">Log Out</string>
+    <string name="AlertLang">Choose language...</string>
+    <string name="ToastFahernheit">THE VALUE ALREADY IN FAHRENHEIT</string>
+    <string name="ToastCelcius">THE VALUE ALREADY IN CELSIUS</string>
+    <string name="Engine1">Engine1</string>
+    <string name="Engine2">Engine2</string>
+    <string name="General">GENERAL</string>
+    <string name="Water">WATER LVL</string>
+    <string name="Battery">BATTERY</string>
+    <string name="QuitAppTitle">Quitting App</string>
+    <string name="QuitAppContent">Do u really want to quit the app</string>
+    <string name="QuitAppYes">Yes</string>
+    <string name="QuitAppNo">No</string>
+    <string name="LangClose">Close</string>
+    <string name="NoData">No Data</string>
+    <string name="Permission">Sorry, u don\'t have the permission</string>
+    <string name="Sign_up">Sign up</string>
+    <string name="log_in">LogIn</string>
+    <string name="AllFields">PLEASE FILL ALL THE FIELDS!</string>
+    <string name="Normal_user">Normal user</string>
+    <string name="ListTitleAlert">DELETE ALL USERS ?</string>
+    <string name="ListTitleContent">ARE U SURE U WANT TO DELETE ALL THE ACCOUNTS ?</string>
+    <!--support -->
+    <string name="SupportText1">Need help?</string>
+    <string name="SupportText2">Talk to us!</string>
+    <string name="SupportText3">Alternatively, call us on (216) 58113274 or email us applications.support@gmail.com on for futher assistance</string>
+    <string name="BtnSupport1">Call Now</string>
+    <string name="BtnSupport2">Send Email</string>
+    <string name="EmailSubject">Complaints</string>
+    <string name="EmailContent">Write here your complaints</string>
+    <!-- body -->
+    <string name="bodyDetected">Current body detected</string>
+    <string name="TotalBodyDetected">Total bodies detected</string>
+    <string name="btnStart">Start</string>
+    <string name="btnStop">Stop</string>
+    <!-- weather -->
+    <string name="humidityText">Humidity</string>
+    <!--send notif -->
+    <string name="TextToken">Remote user token</string>
+    <string name="BtnToken1">Submit</string>
+    <string name="BtnToken2">Copy token</string>
+    <!-- forgot pass -->
+    <string name="forgotPassText">Forgot Password ?</string>
+    <string name="forgotPassDialogTitle">Reset Password ?</string>
+    <string name="forgotPassDialogMsg">Enter Your Email To Receive a Reset Link</string>
+    <string name="forgotPassDialogToastSuccess">The mail has been sent successfully</string>
+    <string name="forgotPassDialogToastFailed">An error happened , couldn\'t sent the email</string>
+    <!-- dialog submit-->
+    <string name="PushFcmeditText1">Enter Your Title</string>
+    <string name="PushFcmeditText2">Enter Your Message</string>
+    <string name="PushFcmbtn">Send</string>
+    <!-- camera -->
+    <string name="btnGetStill">Get still</string>
+
+    <!-- temp/hum -->
+    <string name="TextNoRain">No Rain</string>
+    <string name="TextRain">Raining</string>
+    <string name="TextHeavyRain">Heavy Raining</string>
+
+    <!-- gps -->
+    <string name="TextLatitude">Latitude</string>
+    <string name="TextLongitude">Longitude</string>
+    <string name="btnMap">View On Map</string>
+    <string name="Toastgps">Data successfully uploaded</string>
+    <!-- eneral -->
+    <string name="FrontLight">Front Lights</string>
+    <string name="BackLight">Back Lights</string>
+    <!-- shakings -->
+    <string name="warningText">PLEASE,MAKE SURE TO ACTIVATE THE MONITORING MODE TO RECEIVE MORE ACCURATE VALUES</string>
+
+    <!-- dialogRoleCards -->
+    <string name="DialogTitleAdmin" translatable="false">Admin Key</string>
+    <string name="DialogMsgAdmin" translatable="false">Insert your Key</string>
+    <string name="ToastErrorMsgAdmin" translatable="false">YOUR KEY IS WRONG</string>
+
+    <string name="Admin">Admin</string>
+
+    <string name="toastAccessRobot">This robot cannot be accessed as it is either offline or in maintenance.</string>
+</resources>
