@@ -103,7 +103,7 @@
         -->
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyDflc6gjgQSwvJHz9Cn8m_og5SlZ-63C1c" />
+            android:value="" />
 
         <activity
             android:name=".MapsActivity"
